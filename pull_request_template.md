@@ -10,7 +10,6 @@ Closes #[issue-number]
 ## Testing Performed
 
 - [ ] Tested locally
-- [ ] Tested in dev environment
 - [ ] Manual testing completed
 - [ ] Security considerations reviewed
 
